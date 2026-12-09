@@ -409,7 +409,7 @@ export const menu: MenuCategory[] = [
         id: "09",
         slug: "rice",
         name: "Basmati Rice",
-        note: "Half - 300 ml · Full - 500 ml",
+        note: "Half - 300 gms · Full - 500 gms",
         items: [
           halfFull(
             "veg-rice-01",
