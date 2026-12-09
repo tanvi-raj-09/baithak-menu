@@ -26,7 +26,7 @@ export const subcategoryImages: Record<
   },
 
   "non-vegetarian": {
-    soups: "/images/categories/images/01-soups.jpg",
+    "soups": "/images/categories/images/01-soups.jpg",
     "non-veg-chinese-table": "/images/categories/images/02-non-veg-chinese.jpg",
     "tandoori-table-chicken":
       "/images/categories/images/03-tandoori-chicken.jpg",
@@ -36,17 +36,17 @@ export const subcategoryImages: Record<
     "fish-starters-boneless": "/images/categories/images/06-fish-starters.jpg",
     "fish-table": "/images/categories/images/07-fish-table.jpg",
     "mutton-table": "/images/categories/images/08-mutton-table.jpg",
-    biryanis: "/images/categories/images/09-biryanis.jpg",
+    "biryanis": "/images/categories/images/09-biryanis.jpg",
     "matka-biryani": "/images/categories/images/10-matka-biryani.jpg",
     "egg-table": "/images/categories/images/11-egg-table.jpg",
     "chicken-momos": "/images/categories/images/12-chicken-momos.jpg",
     "non-veg-rolls": "/images/categories/images/13-non-veg-rolls.jpg",
-    khichdi: "/images/categories/images/14-khichdi.jpg",
+    "khichdi": "/images/categories/images/14-khichdi.jpg",
     "non-veg-roti-and-naan":
       "/images/categories/images/15-non-veg-roti-naan.jpg",
     "non-veg-salad": "/images/categories/images/16-salad-papad.jpg",
     "noodles-rice": "/images/categories/images/17-noodles-rice.jpg",
-    beverages: "/images/categories/images/18-beverages.jpg",
-    desserts: "/images/categories/images/19-desserts.jpg",
+    "beverages": "/images/categories/images/18-beverages.jpg",
+    "desserts": "/images/categories/images/19-desserts.jpg",
   },
 };
