@@ -4,7 +4,7 @@ import CategoryCard from "../components/menu/CategoryCard";
 import MenuList from "../components/menu/MenuList";
 import { menu } from "../data/menu";
 import { getSubcategoryIcon } from "../data/subcategoryIcons";
-import { subcategoryImages } from "../data/subcategoryImages";
+import { subcategoryImages } from "../data/subcategoryImages.ts";
 
 export default function SubcategoryMenu() {
   const { category, subcategory, option } = useParams < {
@@ -145,7 +145,13 @@ export default function SubcategoryMenu() {
                       : "View menu"
                   }
                   dietaryType={currentCategory.dietaryType}
-                  image={subcategoryImages[nested.slug] ?? nested.image}
+                  // image={subcategoryImages[nested.slug] ?? nested.image}
+                  image={
+                    (currentCategory.slug === "vegetarian" ||
+                      currentCategory.slug === "non-vegetarian")
+                      ? subcategoryImages[currentCategory.slug]?.[nested.slug] ?? nested.image
+                      : nested.image
+                  }
                   indexLabel={nested.id}
                   Icon={getSubcategoryIcon(nested.slug)}
                 />
