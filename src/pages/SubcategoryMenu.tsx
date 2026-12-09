@@ -4,13 +4,14 @@ import CategoryCard from "../components/menu/CategoryCard";
 import MenuList from "../components/menu/MenuList";
 import { menu } from "../data/menu";
 import { getSubcategoryIcon } from "../data/subcategoryIcons";
+import { subcategoryImages } from "../data/subcategoryImages";
 
 export default function SubcategoryMenu() {
-  const { category, subcategory, option } = useParams<{
+  const { category, subcategory, option } = useParams < {
     category: string;
     subcategory: string;
     option?: string;
-  }>();
+  } > ();
 
   const currentCategory = menu.find((item) => item.slug === category);
   const currentSubcategory = currentCategory?.subcategories.find(
@@ -144,7 +145,7 @@ export default function SubcategoryMenu() {
                       : "View menu"
                   }
                   dietaryType={currentCategory.dietaryType}
-                  image={nested.image}
+                  image={subcategoryImages[nested.slug] ?? nested.image}
                   indexLabel={nested.id}
                   Icon={getSubcategoryIcon(nested.slug)}
                 />

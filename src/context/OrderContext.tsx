@@ -21,10 +21,10 @@ interface OrderContextType {
   clearOrder: () => void;
 }
 
-const OrderContext = createContext<OrderContextType | undefined>(undefined);
+const OrderContext = createContext < OrderContextType | undefined > (undefined);
 
 export function OrderProvider({ children }: { children: ReactNode }) {
-  const [order, setOrder] = useState<OrderEntry[]>(() => {
+  const [order, setOrder] = useState < OrderEntry[] > (() => {
     try {
       const savedOrder = sessionStorage.getItem("morrow-order");
       if (!savedOrder) return [];

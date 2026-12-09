@@ -53,9 +53,8 @@ export default function MenuSection({
                 type="button"
                 role="tab"
                 aria-selected={selectedNestedSlug === nested.slug}
-                className={`nested-nav-pill ${
-                  selectedNestedSlug === nested.slug ? "active" : ""
-                }`}
+                className={`nested-nav-pill ${selectedNestedSlug === nested.slug ? "active" : ""
+                  }`}
                 onClick={() => onSelectNested?.(nested.slug)}
               >
                 {nested.name}

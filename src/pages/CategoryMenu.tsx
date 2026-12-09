@@ -4,9 +4,10 @@ import CategoryCard from "../components/menu/CategoryCard";
 import CategoryNavigation from "../components/menu/CategoryNavigation";
 import { menu } from "../data/menu";
 import { getSubcategoryIcon } from "../data/subcategoryIcons";
+import { subcategoryImages } from "../data/subcategoryImages";
 
 export default function CategoryMenu() {
-  const { category } = useParams<{ category: string }>();
+  const { category } = useParams < { category: string } > ();
 
   const currentCategory = menu.find((item) => item.slug === category);
 
@@ -18,6 +19,11 @@ export default function CategoryMenu() {
       </main>
     );
   }
+
+  const categoryImageMap =
+    subcategoryImages[
+    currentCategory.slug as "vegetarian" | "non-vegetarian"
+    ];
 
   return (
     <main className="page-shell menu-page">
@@ -35,6 +41,7 @@ export default function CategoryMenu() {
           {currentCategory.subcategories.map((subcategory) => {
             const nestedCount = subcategory.subcategories?.length ?? 0;
             const itemCount = subcategory.items?.length ?? 0;
+
             const subtitle =
               nestedCount > 0
                 ? `${nestedCount} options`
@@ -49,7 +56,9 @@ export default function CategoryMenu() {
                 name={subcategory.name}
                 subtitle={subtitle}
                 dietaryType={currentCategory.dietaryType}
-                image={subcategory.image}
+                image={
+                  categoryImageMap?.[subcategory.slug] ?? subcategory.image
+                }
                 indexLabel={subcategory.id}
                 Icon={getSubcategoryIcon(subcategory.slug)}
               />
