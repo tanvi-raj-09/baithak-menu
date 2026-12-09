@@ -1,4 +1,4 @@
-import type { MenuSubcategory } from "../../types/menu";
+import type { MenuSubcategory } from "../../pages/types/menu";
 import MenuList from "./MenuList";
 
 interface Props {

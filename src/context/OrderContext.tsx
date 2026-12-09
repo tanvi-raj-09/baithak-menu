@@ -6,7 +6,7 @@ import {
   type ReactNode,
 } from "react";
 
-import type { OrderItem } from "../types/menu";
+import type { OrderItem } from "../pages/types/menu";
 
 interface OrderEntry {
   item: OrderItem;

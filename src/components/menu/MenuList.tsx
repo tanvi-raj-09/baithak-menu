@@ -1,5 +1,6 @@
-import type { MenuItem as MenuItemType } from "../../types/menu";
+import type { MenuItem as MenuItemType } from "../../pages/types/menu";
 import MenuItem from "./MenuItem";
+import { getMenuItemImage } from "../../data/menuItemImages";
 
 interface Props {
   items: MenuItemType[];
@@ -17,7 +18,13 @@ export default function MenuList({
   return (
     <div className="menu-list">
       {items.map((item) => (
-        <MenuItem key={item.id} item={item} />
+        <MenuItem
+          key={item.id}
+          item={{
+            ...item,
+            image: item.image ?? getMenuItemImage(item.name),
+          }}
+        />
       ))}
     </div>
   );

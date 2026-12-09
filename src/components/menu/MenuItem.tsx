@@ -1,5 +1,5 @@
 import { Check, Plus } from "lucide-react";
-import type { MenuItem as MenuItemType, MenuVariant } from "../../types/menu";
+import type { MenuItem as MenuItemType, MenuVariant } from "../../pages/types/menu";
 import { useOrder } from "../../context/OrderContext";
 
 interface Props {

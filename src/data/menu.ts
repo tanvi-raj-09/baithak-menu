@@ -1,4 +1,4 @@
-import type { MenuCategory, MenuItem } from "../types/menu";
+import type { MenuCategory, MenuItem } from "../pages/types/menu";
 
 const halfFull = (
   id: string,
