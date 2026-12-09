@@ -17,7 +17,7 @@ export const categories: CategorySummary[] = [
     name: "Vegetarian",
     subtitle: "17 Subcategories",
     dietaryType: "veg",
-    image: "/images/categories/Pasta.png",
+    image: "/images/categories/images/11-roti-naan.jpg",
     Icon: Leaf,
   },
   {
@@ -26,7 +26,7 @@ export const categories: CategorySummary[] = [
     name: "Non-Vegetarian",
     subtitle: "12 Subcategories",
     dietaryType: "non-veg",
-    image: "/images/categories/Sandwich & Burger.jpg",
+    image: "/images/categories/images/03-tandoori-chicken.jpg",
     Icon: Drumstick,
   },
 ];
