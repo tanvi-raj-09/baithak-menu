@@ -175,7 +175,7 @@ const images: Record<string, string> = {
 
   // Non-Veg Fried Table
   "fish amritsari (fish fried)": image("111-fish-amritsari"),
-  "non-veg saute": image("nonveg-saute"),
+  "chicken saute": image("nonveg-saute"),
   "fish finger (10 pcs / 20 pcs)": image("112-fish-fingers"),
   "fish fry (2 pcs / 4 pcs)": image("68-fish-fry"),
   // Common menu-name variants

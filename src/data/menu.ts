@@ -71,6 +71,22 @@ const vegNoodlesRice: MenuItem[] = [
       { label: "Chicken", price: 240 },
     ],
   },
+  {
+    id: "veg-noodles-04",
+    name: "Mushroom fried rice",
+    variants: [
+      { label: "Egg", price: 170 },
+      { label: "Chicken", price: 240 },
+    ],
+  },
+  {
+    id: "veg-noodles-05",
+    name: "Paneer Fried Rice",
+    variants: [
+      { label: "Egg", price: 170 },
+      { label: "Chicken", price: 240 },
+    ],
+  },
 ];
 
 const chickenMainCourse: MenuItem[] = [
@@ -591,6 +607,7 @@ export const menu: MenuCategory[] = [
           halfFull("nv-chi-05", "Chicken Coriander", 220, 320),
           halfFull("nv-chi-06", "Chicken Salt 'N' Pepper", 220, 320),
           halfFull("nv-chi-07", "Chicken Bang Bang", 220, 320),
+          { id: "nv-fried-08", name: "Chicken Saute", price: 200 },
         ],
       },
       {
@@ -616,9 +633,9 @@ export const menu: MenuCategory[] = [
             "Full (4 pcs)",
           ),
           { id: "nv-fried-04", name: "Chicken Kadi (5 pcs)", price: 90 },
-          { id: "nv-fried-08", name: "Non-Veg Saute", price: 200 },
           { id: "nv-fried-05", name: "Chicken Popcorn (15 pcs)", price: 240 },
           { id: "nv-fried-06", name: "Chicken Pakoda (15 pcs)", price: 240 },
+
           halfFull("nv-fried-07", "Fried Chicken", 250, 350, "Half", "Full"),
         ],
       },
