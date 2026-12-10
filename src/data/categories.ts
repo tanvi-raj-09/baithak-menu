@@ -24,7 +24,7 @@ export const categories: CategorySummary[] = [
     id: 2,
     slug: "non-vegetarian",
     name: "Non-Vegetarian",
-    subtitle: "17 Subcategories",
+    subtitle: "18 Subcategories",
     dietaryType: "non-veg",
     image: "/images/categories/images/03-tandoori-chicken.jpg",
     Icon: Drumstick,

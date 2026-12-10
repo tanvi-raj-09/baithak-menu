@@ -51,7 +51,6 @@ const vegNoodlesRice: MenuItem[] = [
     id: "veg-noodles-01",
     name: "Fried Rice",
     variants: [
-      { label: "Veg", price: 130 },
       { label: "Egg", price: 160 },
       { label: "Chicken", price: 230 },
     ],
@@ -60,7 +59,6 @@ const vegNoodlesRice: MenuItem[] = [
     id: "veg-noodles-02",
     name: "Hakka Noodles",
     variants: [
-      { label: "Veg", price: 130 },
       { label: "Egg", price: 160 },
       { label: "Chicken", price: 230 },
     ],
@@ -69,13 +67,10 @@ const vegNoodlesRice: MenuItem[] = [
     id: "veg-noodles-03",
     name: "Schezwan Noodles",
     variants: [
-      { label: "Veg", price: 140 },
       { label: "Egg", price: 170 },
       { label: "Chicken", price: 240 },
     ],
   },
-  { id: "veg-noodles-04", name: "Mushroom Fried Rice", price: 210 },
-  { id: "veg-noodles-05", name: "Paneer Fried Rice", price: 210 },
 ];
 
 const chickenMainCourse: MenuItem[] = [
@@ -120,6 +115,7 @@ export const menu: MenuCategory[] = [
         items: [
           { id: "veg-fried-01", name: "French Fries", price: 120 },
           { id: "veg-fried-02", name: "Peanut Masala", price: 180 },
+          { id: "veg-fried-08", name: "Veg Saute", price: 200 },
           { id: "veg-fried-03", name: "Chana Roast", price: 220 },
           { id: "veg-fried-04", name: "Veg Fingers", price: 250 },
           { id: "veg-fried-05", name: "Veg Hara Bhara Kebab", price: 250 },
@@ -620,6 +616,7 @@ export const menu: MenuCategory[] = [
             "Full (4 pcs)",
           ),
           { id: "nv-fried-04", name: "Chicken Kadi (5 pcs)", price: 90 },
+          { id: "nv-fried-08", name: "Non-Veg Saute", price: 200 },
           { id: "nv-fried-05", name: "Chicken Popcorn (15 pcs)", price: 240 },
           { id: "nv-fried-06", name: "Chicken Pakoda (15 pcs)", price: 240 },
           halfFull("nv-fried-07", "Fried Chicken", 250, 350, "Half", "Full"),
@@ -999,12 +996,7 @@ export const menu: MenuCategory[] = [
           { id: "nv-roti-01", name: "Chicken Keema Paratha", price: 150 },
         ],
       },
-      {
-        id: "16",
-        slug: "non-veg-salad",
-        name: "Salad & Papad",
-        items: [{ id: "nv-salad-01", name: "Chicken Salad", price: 240 }],
-      },
+
       {
         id: "17",
         slug: "noodles-rice",
