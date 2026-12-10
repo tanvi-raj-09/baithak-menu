@@ -607,7 +607,7 @@ export const menu: MenuCategory[] = [
           halfFull("nv-chi-05", "Chicken Coriander", 220, 320),
           halfFull("nv-chi-06", "Chicken Salt 'N' Pepper", 220, 320),
           halfFull("nv-chi-07", "Chicken Bang Bang", 220, 320),
-          { id: "nv-fried-08", name: "Chicken Saute", price: 200 },
+          { id: "nv-fried-08", name: "Chicken Saute", price: 240 },
         ],
       },
       {
