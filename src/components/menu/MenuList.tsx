@@ -1,3 +1,4 @@
+
 import type { MenuItem as MenuItemType } from "../../pages/types/menu";
 import MenuItem from "./MenuItem";
 import { getMenuItemImage } from "../../data/menuItemImages";

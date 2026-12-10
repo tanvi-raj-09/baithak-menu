@@ -1,20 +1,21 @@
 import { Check, Plus } from "lucide-react";
 import type { MenuItem as MenuItemType, MenuVariant } from "../../pages/types/menu";
 import { useOrder } from "../../context/OrderContext";
+import { getMenuItemImage } from "../../data/menuItemImages";
 
 interface Props {
   item: MenuItemType;
 }
 
 export default function MenuItem({ item }: Props) {
+  const imageSrc = item.image ?? getMenuItemImage(item.name);
+
   const { order, addItem } = useOrder();
 
   const imageBox = (
     <div className="menu-item-image">
-      {item.image ? (
-        <img src={item.image} alt={item.name} />
-      ) : (
-        <span className="menu-item-image-placeholder">Image coming soon</span>
+      {imageSrc && (
+        <img src={imageSrc} alt={item.name} />
       )}
     </div>
   );
