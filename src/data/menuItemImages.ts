@@ -179,7 +179,7 @@ const images: Record<string, string> = {
   // Common menu-name variants
   "fish finger": image("112-fish-fingers"),
 
-  "veg fingers": image("veg-fingers"),
+  "veg fingers": image("veg-fingers.png"),
   "veg hara bhara kebab": image("veg-hara-bhara-kebab"),
   "corn methi kebab": image("corn-methi-kebab"),
   "paneer pakoda": image("paneer-pakoda"),

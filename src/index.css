@@ -815,7 +815,7 @@ button {
   margin: 0;
   color: var(--brown);
   font-family: var(--font-menu);
-  font-size: 17px;
+  font-size: 20px;
   font-weight: 600;
 }
 
@@ -899,7 +899,7 @@ button {
   }
 
   .menu-item-heading h3 {
-    font-size: 17px;
+    font-size: 21px;
     font-weight: 700;
     line-height: 1.25;
     color: #1f1916;
