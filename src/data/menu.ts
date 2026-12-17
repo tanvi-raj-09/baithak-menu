@@ -19,12 +19,13 @@ const halfFull = (
 const commonBeverages: MenuItem[] = [
   { id: "common-bev-01", name: "Hot Tea", price: 30 },
   { id: "common-bev-02", name: "Hot Coffee", price: 40 },
-  { id: "common-bev-03", name: "Cold Coffee", price: 80 },
-  { id: "common-bev-04", name: "Masala Cold Drink", price: 50 },
-  { id: "common-bev-05", name: "Lassi", price: 50 },
-  { id: "common-bev-06", name: "Buttermilk", price: 40 },
-  { id: "common-bev-07", name: "Fresh Lime Soda", price: 40 },
-  { id: "common-bev-08", name: "Virgin Mojito", price: 80 },
+  { id: "common-bev-03", name: "Cold Coffee", price: 100 },
+  { id: "common-bev-04", name: "Cold Coffee with Ice-Cream", price: 120 },
+  { id: "common-bev-05", name: "Masala Cold Drink", price: 50 },
+  { id: "common-bev-06", name: "Lassi", price: 50 },
+  { id: "common-bev-07", name: "Buttermilk", price: 40 },
+  { id: "common-bev-08", name: "Fresh Lime Soda", price: 40 },
+  { id: "common-bev-09", name: "Virgin Mojito", price: 80 },
 ];
 
 const commonDesserts: MenuItem[] = [
@@ -50,13 +51,40 @@ const vegNoodlesRice: MenuItem[] = [
   {
     id: "veg-noodles-01",
     name: "Fried Rice",
+    variants: [{ label: "Veg", price: 130 }],
+  },
+  {
+    id: "veg-noodles-02",
+    name: "Hakka Noodles",
+    variants: [{ label: "Veg", price: 130 }],
+  },
+  {
+    id: "veg-noodles-03",
+    name: "Schezwan Noodles",
+    variants: [{ label: "Veg", price: 140 }],
+  },
+  {
+    id: "veg-noodles-04",
+    name: "Mushroom fried rice",
+    price: 210,
+  },
+  {
+    id: "veg-noodles-05",
+    name: "Paneer Fried Rice",
+    price: 210,
+  },
+];
+const nonVegNoodlesRice: MenuItem[] = [
+  {
+    id: "nv-noodles-01",
+    name: "Fried Rice",
     variants: [
       { label: "Egg", price: 160 },
       { label: "Chicken", price: 230 },
     ],
   },
   {
-    id: "veg-noodles-02",
+    id: "nv-noodles-02",
     name: "Hakka Noodles",
     variants: [
       { label: "Egg", price: 160 },
@@ -64,24 +92,8 @@ const vegNoodlesRice: MenuItem[] = [
     ],
   },
   {
-    id: "veg-noodles-03",
+    id: "nv-noodles-03",
     name: "Schezwan Noodles",
-    variants: [
-      { label: "Egg", price: 170 },
-      { label: "Chicken", price: 240 },
-    ],
-  },
-  {
-    id: "veg-noodles-04",
-    name: "Mushroom fried rice",
-    variants: [
-      { label: "Egg", price: 170 },
-      { label: "Chicken", price: 240 },
-    ],
-  },
-  {
-    id: "veg-noodles-05",
-    name: "Paneer Fried Rice",
     variants: [
       { label: "Egg", price: 170 },
       { label: "Chicken", price: 240 },
@@ -131,12 +143,12 @@ export const menu: MenuCategory[] = [
         items: [
           { id: "veg-fried-01", name: "French Fries", price: 120 },
           { id: "veg-fried-02", name: "Peanut Masala", price: 180 },
-          { id: "veg-fried-08", name: "Veg Saute", price: 200 },
           { id: "veg-fried-03", name: "Chana Roast", price: 220 },
           { id: "veg-fried-04", name: "Veg Fingers", price: 250 },
           { id: "veg-fried-05", name: "Veg Hara Bhara Kebab", price: 250 },
           { id: "veg-fried-06", name: "Corn Methi Kebab", price: 250 },
           { id: "veg-fried-07", name: "Paneer Pakoda", price: 220 },
+          { id: "veg-fried-08", name: "Veg Saute", price: 200 },
         ],
       },
       {
@@ -421,39 +433,39 @@ export const menu: MenuCategory[] = [
         id: "09",
         slug: "rice",
         name: "Basmati Rice",
-        note: "Half - 300 gms · Full - 500 gms",
+        note: "Half - 300 ml · Full - 500 ml",
         items: [
           halfFull(
             "veg-rice-01",
             "Steam Rice",
             80,
             150,
-            "Half (300 gms)",
-            "Full (500 gms)",
+            "Half (300 ml)",
+            "Full (500 ml)",
           ),
           halfFull(
             "veg-rice-02",
             "Jeera Rice",
             90,
             160,
-            "Half (300 gms)",
-            "Full (500 gms)",
+            "Half (300 ml)",
+            "Full (500 ml)",
           ),
           halfFull(
             "veg-rice-03",
             "Onion Tomato Jeera Rice",
             110,
             180,
-            "Half (300 gms)",
-            "Full (500 gms)",
+            "Half (300 ml)",
+            "Full (500 ml)",
           ),
           halfFull(
             "veg-rice-04",
             "Veg Pulao",
             150,
             220,
-            "Half (300 gms)",
-            "Full (500 gms)",
+            "Half (300 ml)",
+            "Full (500 ml)",
           ),
           { id: "veg-rice-05", name: "Lemon Rice", price: 180 },
         ],
@@ -465,7 +477,7 @@ export const menu: MenuCategory[] = [
         items: [
           {
             id: "veg-khichdi-01",
-            name: "Veg Dal Khichdi (500 gms)",
+            name: "Veg Dal Khichdi (500 ml)",
             price: 180,
           },
         ],
@@ -607,7 +619,6 @@ export const menu: MenuCategory[] = [
           halfFull("nv-chi-05", "Chicken Coriander", 220, 320),
           halfFull("nv-chi-06", "Chicken Salt 'N' Pepper", 220, 320),
           halfFull("nv-chi-07", "Chicken Bang Bang", 220, 320),
-          { id: "nv-fried-08", name: "Chicken Saute", price: 240 },
         ],
       },
       {
@@ -635,8 +646,9 @@ export const menu: MenuCategory[] = [
           { id: "nv-fried-04", name: "Chicken Kadi (5 pcs)", price: 90 },
           { id: "nv-fried-05", name: "Chicken Popcorn (15 pcs)", price: 240 },
           { id: "nv-fried-06", name: "Chicken Pakoda (15 pcs)", price: 240 },
-
           halfFull("nv-fried-07", "Fried Chicken", 250, 350, "Half", "Full"),
+          { id: "nv-fried-08", name: "Non-Veg Saute", price: 200 },
+          { id: "nv-salad-01", name: "Chicken Saute", price: 240 },
         ],
       },
       {
@@ -1013,12 +1025,11 @@ export const menu: MenuCategory[] = [
           { id: "nv-roti-01", name: "Chicken Keema Paratha", price: 150 },
         ],
       },
-
       {
         id: "17",
         slug: "noodles-rice",
         name: "Noodles / Rice",
-        items: [...vegNoodlesRice],
+        items: nonVegNoodlesRice,
       },
       {
         id: "18",
