@@ -647,7 +647,7 @@ export const menu: MenuCategory[] = [
           { id: "nv-fried-05", name: "Chicken Popcorn (15 pcs)", price: 240 },
           { id: "nv-fried-06", name: "Chicken Pakoda (15 pcs)", price: 240 },
           halfFull("nv-fried-07", "Fried Chicken", 250, 350, "Half", "Full"),
-          { id: "nv-fried-08", name: "Non-Veg Saute", price: 200 },
+
           { id: "nv-salad-01", name: "Chicken Saute", price: 240 },
         ],
       },
