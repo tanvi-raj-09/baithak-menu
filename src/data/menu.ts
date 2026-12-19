@@ -21,16 +21,16 @@ const commonBeverages: MenuItem[] = [
   { id: "common-bev-02", name: "Hot Coffee", price: 40 },
   { id: "common-bev-03", name: "Cold Coffee", price: 100 },
   { id: "common-bev-04", name: "Cold Coffee with Ice-Cream", price: 120 },
-  { id: "common-bev-05", name: "Masala Cold Drink", price: 50 },
-  { id: "common-bev-06", name: "Lassi", price: 50 },
-  { id: "common-bev-07", name: "Buttermilk", price: 40 },
-  { id: "common-bev-08", name: "Fresh Lime Soda", price: 40 },
-  { id: "common-bev-09", name: "Virgin Mojito", price: 80 },
+  { id: "common-bev-05", name: "Masala Cold Drink", price: 60 },
+  { id: "common-bev-06", name: "Lassi", price: 70 },
+  { id: "common-bev-07", name: "Buttermilk", price: 50 },
+  { id: "common-bev-08", name: "Fresh Lime Soda", price: 50 },
+  { id: "common-bev-09", name: "Virgin Mojito", price: 90 },
 ];
 
 const commonDesserts: MenuItem[] = [
   { id: "common-des-01", name: "Gulab Jamun (2 pcs)", price: 50 },
-  { id: "common-des-02", name: "Kulhad Rabdi", price: 60 },
+  { id: "common-des-02", name: "Kulhad Rabdi", price: 70 },
 ];
 
 const vegSoups: MenuItem[] = [
@@ -51,27 +51,27 @@ const vegNoodlesRice: MenuItem[] = [
   {
     id: "veg-noodles-01",
     name: "Fried Rice",
-    variants: [{ label: "Veg", price: 130 }],
+    variants: [{ label: "Veg", price: 180 }],
   },
   {
     id: "veg-noodles-02",
     name: "Hakka Noodles",
-    variants: [{ label: "Veg", price: 130 }],
+    variants: [{ label: "Veg", price: 180 }],
   },
   {
     id: "veg-noodles-03",
     name: "Schezwan Noodles",
-    variants: [{ label: "Veg", price: 140 }],
+    variants: [{ label: "Veg", price: 200 }],
   },
   {
     id: "veg-noodles-04",
     name: "Mushroom fried rice",
-    price: 210,
+    price: 250,
   },
   {
     id: "veg-noodles-05",
     name: "Paneer Fried Rice",
-    price: 210,
+    price: 250,
   },
 ];
 const nonVegNoodlesRice: MenuItem[] = [
@@ -79,24 +79,24 @@ const nonVegNoodlesRice: MenuItem[] = [
     id: "nv-noodles-01",
     name: "Fried Rice",
     variants: [
-      { label: "Egg", price: 160 },
-      { label: "Chicken", price: 230 },
+      { label: "Egg", price: 220 },
+      { label: "Chicken", price: 280 },
     ],
   },
   {
     id: "nv-noodles-02",
     name: "Hakka Noodles",
     variants: [
-      { label: "Egg", price: 160 },
-      { label: "Chicken", price: 230 },
+      { label: "Egg", price: 220 },
+      { label: "Chicken", price: 280 },
     ],
   },
   {
     id: "nv-noodles-03",
     name: "Schezwan Noodles",
     variants: [
-      { label: "Egg", price: 170 },
-      { label: "Chicken", price: 240 },
+      { label: "Egg", price: 240 },
+      { label: "Chicken", price: 280 },
     ],
   },
 ];
@@ -438,16 +438,16 @@ export const menu: MenuCategory[] = [
           halfFull(
             "veg-rice-01",
             "Steam Rice",
-            80,
-            150,
+            90,
+            160,
             "Half (300 ml)",
             "Full (500 ml)",
           ),
           halfFull(
             "veg-rice-02",
             "Jeera Rice",
-            90,
-            160,
+            100,
+            190,
             "Half (300 ml)",
             "Full (500 ml)",
           ),
@@ -455,7 +455,7 @@ export const menu: MenuCategory[] = [
             "veg-rice-03",
             "Onion Tomato Jeera Rice",
             110,
-            180,
+            230,
             "Half (300 ml)",
             "Full (500 ml)",
           ),
@@ -463,11 +463,11 @@ export const menu: MenuCategory[] = [
             "veg-rice-04",
             "Veg Pulao",
             150,
-            220,
+            250,
             "Half (300 ml)",
             "Full (500 ml)",
           ),
-          { id: "veg-rice-05", name: "Lemon Rice", price: 180 },
+          { id: "veg-rice-05", name: "Lemon Rice", price: 200 },
         ],
       },
       {
@@ -478,7 +478,7 @@ export const menu: MenuCategory[] = [
           {
             id: "veg-khichdi-01",
             name: "Veg Dal Khichdi (500 ml)",
-            price: 180,
+            price: 220,
           },
         ],
       },
@@ -488,15 +488,15 @@ export const menu: MenuCategory[] = [
         name: "Roti & Naan",
         items: [
           { id: "veg-roti-01", name: "Tandoori Roti", price: 20 },
-          { id: "veg-roti-02", name: "Butter Roti", price: 25 },
-          { id: "veg-roti-03", name: "Butter Naan", price: 60 },
-          { id: "veg-roti-04", name: "Lachha Paratha", price: 60 },
+          { id: "veg-roti-02", name: "Butter Roti", price: 30 },
+          { id: "veg-roti-03", name: "Butter Naan", price: 70 },
+          { id: "veg-roti-04", name: "Lachha Paratha", price: 70 },
           { id: "veg-roti-05", name: "Garlic Naan", price: 90 },
-          { id: "veg-roti-06", name: "Cheese Garlic Naan", price: 110 },
+          { id: "veg-roti-06", name: "Cheese Garlic Naan", price: 120 },
           { id: "veg-roti-07", name: "Aloo / Onion / Veg Kulcha", price: 120 },
-          { id: "veg-roti-08", name: "Aloo / Onion / Veg Paratha", price: 120 },
-          { id: "veg-roti-09", name: "Paneer Kulcha / Paratha", price: 130 },
-          { id: "veg-roti-10", name: "Phulka / Tawa Roti", price: 20 },
+          { id: "veg-roti-08", name: "Aloo / Onion / Veg Paratha", price: 130 },
+          { id: "veg-roti-09", name: "Paneer Kulcha / Paratha", price: 150 },
+          { id: "veg-roti-10", name: "Tawa Roti", price: 20 },
         ],
       },
       {
@@ -552,8 +552,8 @@ export const menu: MenuCategory[] = [
         name: "Salad & Papad",
         items: [
           { id: "veg-salad-01", name: "Papad Dry", price: 30 },
-          { id: "veg-salad-02", name: "Papad Fry", price: 30 },
-          { id: "veg-salad-03", name: "Papad Masala", price: 40 },
+          { id: "veg-salad-02", name: "Papad Fry", price: 40 },
+          { id: "veg-salad-03", name: "Papad Masala", price: 50 },
           { id: "veg-salad-04", name: "Green Salad", price: 90 },
           { id: "veg-salad-05", name: "Curd Salad", price: 110 },
         ],
@@ -563,7 +563,7 @@ export const menu: MenuCategory[] = [
         slug: "raita",
         name: "Raita",
         items: [
-          { id: "veg-raita-01", name: "Mix Veg Raita", price: 90 },
+          { id: "veg-raita-01", name: "Mix Veg Raita", price: 100 },
           { id: "veg-raita-02", name: "Boondi Raita", price: 90 },
         ],
       },
@@ -1009,20 +1009,13 @@ export const menu: MenuCategory[] = [
           { id: "nv-roll-04", name: "Chicken Chilli Roll", price: 150 },
         ],
       },
-      {
-        id: "14",
-        slug: "khichdi",
-        name: "Khichdi",
-        items: [
-          { id: "nv-khichdi-01", name: "Chicken Khichdi (500 ml)", price: 220 },
-        ],
-      },
+
       {
         id: "15",
         slug: "non-veg-roti-and-naan",
         name: "Non-Veg Roti & Naan",
         items: [
-          { id: "nv-roti-01", name: "Chicken Keema Paratha", price: 150 },
+          { id: "nv-roti-01", name: "Chicken Keema Paratha", price: 180 },
         ],
       },
       {
