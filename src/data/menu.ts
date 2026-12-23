@@ -43,8 +43,9 @@ const vegSoups: MenuItem[] = [
 const nonVegSoups: MenuItem[] = [
   { id: "nv-soup-01", name: "Hot & Sour Soup", price: 120 },
   { id: "nv-soup-02", name: "Manchow Soup", price: 120 },
-  { id: "nv-soup-03", name: "Mushroom / Paneer Soup", price: 120 },
-  { id: "nv-soup-04", name: "Lemon Coriander Soup", price: 120 },
+  { id: "nv-soup-03", name: "Chicken Soup", price: 150 },
+  { id: "nv-soup-04", name: "Mushroom Soup", price: 120 },
+  { id: "nv-soup-05", name: "Lemon Coriander Soup", price: 120 },
 ];
 
 const vegNoodlesRice: MenuItem[] = [

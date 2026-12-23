@@ -61,6 +61,7 @@ const images: Record<string, string> = {
   "mushroom tikka": image("mushroom-tikka"),
   "mutton champaran": image("mutton-champaran"),
   "paneer achari tikka": image("paneer-achari-tikka"),
+  "chicken soup": image("chicken-soup"),
   "paneer chilli roll": image("124-paneer-chilli-roll"),
   "paneer fried rice": image("105-paneer-fried-rice"),
   "paneer kathi roll": image("paneer-kathi-roll"),
