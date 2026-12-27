@@ -34,18 +34,18 @@ const commonDesserts: MenuItem[] = [
 ];
 
 const vegSoups: MenuItem[] = [
-  { id: "veg-soup-01", name: "Hot & Sour Soup", price: 100 },
-  { id: "veg-soup-02", name: "Manchow Soup", price: 100 },
-  { id: "veg-soup-03", name: "Mushroom / Paneer Soup", price: 100 },
-  { id: "veg-soup-04", name: "Lemon Coriander Soup", price: 100 },
+  { id: "veg-soup-01", name: "Hot & Sour Soup", price: 120 },
+  { id: "veg-soup-02", name: "Manchow Soup", price: 120 },
+  { id: "veg-soup-03", name: "Mushroom / Paneer Soup", price: 120 },
+  { id: "veg-soup-04", name: "Lemon Coriander Soup", price: 120 },
 ];
 
 const nonVegSoups: MenuItem[] = [
-  { id: "nv-soup-01", name: "Hot & Sour Soup", price: 120 },
-  { id: "nv-soup-02", name: "Manchow Soup", price: 120 },
+  { id: "nv-soup-01", name: "Hot & Sour Soup", price: 150 },
+  { id: "nv-soup-02", name: "Manchow Soup", price: 150 },
   { id: "nv-soup-03", name: "Chicken Soup", price: 150 },
-  { id: "nv-soup-04", name: "Mushroom / Paneer Soup", price: 120 },
-  { id: "nv-soup-05", name: "Lemon Coriander Soup", price: 120 },
+  { id: "nv-soup-04", name: "Mushroom / Paneer Soup", price: 150 },
+  { id: "nv-soup-05", name: "Lemon Coriander Soup", price: 150 },
 ];
 
 const vegNoodlesRice: MenuItem[] = [
